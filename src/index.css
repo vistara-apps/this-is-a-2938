@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --accent: hsl(160 60% 45%);
+  --primary: hsl(210 90% 50%);
+  --bg-primary: hsl(210 30% 95%);
+  --bg-secondary: hsl(0 0% 100%);
+  --text-primary: hsl(210 15% 15%);
+  --text-secondary: hsl(210 15% 40%);
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.75;
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+}
+
+.display {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.heading1 {
+  font-size: 1.875rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.body {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+.caption {
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
